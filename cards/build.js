@@ -81,7 +81,7 @@ banner:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),v
     <div>
       <h1 style="font-size:40px">Hi, I'm Tyron 👋</h1>
       <div style="font-size:18px;color:var(--muted);margin:6px 0 16px">Full-stack engineer from Vietnam. I ship things end-to-end: the API, the app, the deploy,<br>and lately I build a lot of them <b style="color:var(--text)">with</b> AI agents rather than around them.</div>
-      <div>${[['Go','teal'],['Rust','amber'],['Next.js','blue'],['TypeScript','blue'],['PostgreSQL','violet'],['Claude Agent SDK','red'],['ESP32','green']].map(([t,c])=>chip(t,c)).join('')}</div>
+      <div>${[['Go','teal'],['Rust','amber'],['Next.js','blue'],['TypeScript','blue'],['PostgreSQL','violet'],['Claude Agent SDK','red']].map(([t,c])=>chip(t,c)).join('')}</div>
     </div>
   </div>
   <div class="grid g4" style="margin-top:14px">
@@ -95,7 +95,6 @@ banner:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),v
 'tile-devhub':()=>tile('window','teal','Dev Hub','Rust · native macOS app','One window for every Claude Code and Codex chat across all repos, and the same chat on the phone. 257 MB instead of ~1 GB.',[['Rust','amber'],['Chromium (CEF)','blue'],['Claude Code','red'],['PWA','violet']]),
 'tile-vnime':()=>tile('key','red','VnIme','Rust · MIT · macOS input method','Telex Vietnamese typing with no underline, English kept intact, and Chrome\'s address bar handled right.',[['Rust','amber'],['Swift','red'],['InputMethodKit','blue'],['0 deps','green']]),
 'tile-tales':()=>tile('rocket','violet','Tales of Ascension','Live on Google Play','Solo-built wuxia auto-battler card RPG: client, backend and combat engine.',[['Next.js','blue'],['Capacitor','teal'],['Go','teal'],['PostgreSQL','violet'],['Cocos Creator','amber']]),
-'tile-banrap':()=>tile('plug','amber','Bàn Ráp','Free course · in Vietnamese','Self-study electronics: Ohm\'s law → ESP32 → robots, with breadboard pictures and a circuit simulator.',[['ESP32','green'],['Robotics','amber'],['Gemini Live','blue'],['Simulator','violet']]),
 
 // Luật dựng pipeline: code tất định lo điều phối, model lo phán đoán, người duyệt việc không đảo ngược được.
 rule:()=>`<section>

@@ -1,9 +1,8 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-banner-dark.png"><img src="images/card-banner-light.png" alt="Hi, I'm Tyron. Full-stack engineer from Vietnam who ships things end-to-end and builds them with AI agents. Go, Rust, Next.js, TypeScript, PostgreSQL, Claude Agent SDK, ESP32. One solo-built game live on Google Play, five AI pipelines, three public dev tools, a 24/7 home lab."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-banner-dark.png"><img src="images/card-banner-light.png" alt="Hi, I'm Tyron. Full-stack engineer from Vietnam who ships things end-to-end and builds them with AI agents. Go, Rust, Next.js, TypeScript, PostgreSQL, Claude Agent SDK. One solo-built game live on Google Play, five AI pipelines, three public dev tools, a 24/7 home lab."></picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tyron-nhat-anh-a484a4154/"><img src="https://img.shields.io/badge/LinkedIn-tyron--nhat--anh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:nguyennhatanh96@gmail.com"><img src="https://img.shields.io/badge/Email-nguyennhatanh96@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://bibaplay.com"><img src="https://img.shields.io/badge/Bàn%20Ráp-bibaplay.com-F59E0B?style=for-the-badge&logo=espressif&logoColor=white" alt="Bàn Ráp"></a>
 </p>
 
 ## 🚀 Things I've shipped
@@ -14,16 +13,14 @@
 <td width="50%"><a href="https://github.com/TyronNA/vn-ime"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-vnime-dark.png"><img src="images/card-tile-vnime-light.png" alt="VnIme: Telex Vietnamese input method for macOS in Rust and Swift, MIT licensed, no dependencies." width="100%"></picture></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://play.google.com/store/apps/details?id=com.mgho.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-tales-dark.png"><img src="images/card-tile-tales-light.png" alt="Tales of Ascension: solo-built wuxia auto-battler card RPG, live on Google Play. Next.js, Capacitor, Go, PostgreSQL, Cocos Creator." width="100%"></picture></a></td>
-<td width="50%"><a href="https://bibaplay.com"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-banrap-dark.png"><img src="images/card-tile-banrap-light.png" alt="Bàn Ráp: free self-study electronics course in Vietnamese, from Ohm's law to ESP32 to robots, with a circuit simulator." width="100%"></picture></a></td>
+<td colspan="2" align="center"><table><tr><td width="460"><a href="https://play.google.com/store/apps/details?id=com.mgho.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-tales-dark.png"><img src="images/card-tile-tales-light.png" alt="Tales of Ascension: solo-built wuxia auto-battler card RPG, live on Google Play. Next.js, Capacitor, Go, PostgreSQL, Cocos Creator." width="100%"></picture></a></td></tr></table></td>
 </tr>
 </table>
 
-<sub>Bàn Ráp is open source too: [code](https://github.com/TyronNA/bibaplay), including the ESP32 robot firmware and its Gemini Live voice server. Dev Hub started as a [VS Code extension](https://github.com/TyronNA/devhub-for-claude-code).</sub>
+<sub>Dev Hub started as a [VS Code extension](https://github.com/TyronNA/devhub-for-claude-code).</sub>
 
 ## 🌱 Currently learning
 
-- **Robotics** — working up from electronics basics to ESP32 to small robots: sensors, motors, lithium power, an on-device voice assistant. I write up what I learn as [Bàn Ráp](https://bibaplay.com).
 - **AI agents** — multi-agent orchestration, tool permissions and human-in-the-loop gates, keeping long-running agents cheap and safe to leave alone.
 
 ## 🤖 AI pipelines
@@ -55,4 +52,6 @@ Anything irreversible — a merge, a sent email, a submitted order — waits for
 | **Frontend** | <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind"> <img src="https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white" alt="Swift"> |
 | **Games** | <img src="https://img.shields.io/badge/Cocos%20Creator-55C2E1?style=flat-square&logo=cocos&logoColor=white" alt="Cocos Creator"> <img src="https://img.shields.io/badge/Capacitor-119EFF?style=flat-square&logo=capacitor&logoColor=white" alt="Capacitor"> |
 | **AI** | <img src="https://img.shields.io/badge/Claude%20Agent%20SDK-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Agent SDK"> <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude Code"> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg"> |
-| **Ops** | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> |
+| **Ops** | <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux"> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" alt="Tailscale"> |
+
+<sub>On the side: tinkering with electronics and ESP32 robots, written up as <a href="https://bibaplay.com">Bàn Ráp</a> (in Vietnamese).</sub>
