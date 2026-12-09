@@ -76,7 +76,7 @@ const tile=(icon,c,name,status,line,chips)=>`<section style="padding:18px 20px;h
   <div>${chips.map(([t,k])=>chip(t,k)).join('')}</div>
 </section>`;
 const CARDS={
-banner2:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),var(--blue-soft) 55%,var(--violet-soft));padding:30px 32px">
+banner3:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),var(--blue-soft) 55%,var(--violet-soft));padding:30px 32px">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px">
     <div>
       <h1 style="font-size:40px">Hi, I'm Tyron 👋</h1>
@@ -87,12 +87,12 @@ banner2:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),
   <div class="grid g4" style="margin-top:14px">
     <div class="stat"><div class="v" style="color:var(--teal)">1</div><div class="l">solo-built game live on Google Play</div></div>
     <div class="stat"><div class="v" style="color:var(--blue)">5</div><div class="l">AI pipelines, from Slack thread to MP4</div></div>
-    <div class="stat"><div class="v" style="color:var(--amber)">3</div><div class="l">public dev tools: Dev Hub ×2, VnIme</div></div>
+    <div class="stat"><div class="v" style="color:var(--amber)">3</div><div class="l">open-source dev tools: Dev Hub ×2, VnIme</div></div>
     <div class="stat"><div class="v" style="color:var(--violet)">24/7</div><div class="l">home lab running the bots</div></div>
   </div>
 </section>`,
 
-'tile-devhub':()=>tile('window','teal','Dev Hub','Rust · native macOS app','One window for every Claude Code and Codex chat across all repos, and the same chat on the phone. 257 MB instead of ~1 GB.',[['Rust','amber'],['Chromium (CEF)','blue'],['Claude Code','red'],['PWA','violet']]),
+'tile-devhub2':()=>tile('window','teal','Dev Hub','Rust · MIT · native macOS app','One window for every Claude Code and Codex chat across all repos, and the same chat on the phone. 257 MB instead of ~1 GB.',[['Rust','amber'],['Chromium (CEF)','blue'],['Claude Code','red'],['PWA','violet']]),
 'tile-vnime':()=>tile('key','red','VnIme','Rust · MIT · macOS input method','Telex Vietnamese typing with no underline, English kept intact, and Chrome\'s address bar handled right.',[['Rust','amber'],['Swift','red'],['InputMethodKit','blue'],['0 deps','green']]),
 'wide-tales':()=>tile('rocket','violet','Tales of Ascension','Live on Google Play','Solo-built wuxia auto-battler card RPG: client, backend and combat engine.',[['Next.js','blue'],['Capacitor','teal'],['Go','teal'],['PostgreSQL','violet'],['Cocos Creator','amber']]).replace('height:206px','height:auto'),
 
