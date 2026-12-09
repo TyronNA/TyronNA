@@ -66,7 +66,7 @@ const use=(name,x,y,s,c)=>`<use href="#i-${name}" x="${x}" y="${y}" width="${s}"
 const box=(x,y,w,h,fill,stroke)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="12" fill="var(--${fill})" stroke="var(--${stroke})"/>`;
 const arrow=(x1,y1,x2,y2)=>`<path d="M${x1},${y1} L${x2},${y2}" stroke="var(--arrow)" stroke-width="2" marker-end="url(#arr)"/>`;
 
-const WIDTH={tile:460};
+const WIDTH={tile:460,wide:960};
 const chip=(t,c)=>`<span style="display:inline-block;font-size:12px;font-weight:650;padding:3px 9px;border-radius:999px;margin:0 6px 6px 0;background:var(--${c}-soft);color:var(--${c})">${t}</span>`;
 // Thẻ dự án: icon, tên, một dòng, chip công nghệ, nhãn trạng thái.
 const tile=(icon,c,name,status,line,chips)=>`<section style="padding:18px 20px;height:206px">
@@ -76,7 +76,7 @@ const tile=(icon,c,name,status,line,chips)=>`<section style="padding:18px 20px;h
   <div>${chips.map(([t,k])=>chip(t,k)).join('')}</div>
 </section>`;
 const CARDS={
-banner:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),var(--blue-soft) 55%,var(--violet-soft));padding:30px 32px">
+banner2:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),var(--blue-soft) 55%,var(--violet-soft));padding:30px 32px">
   <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px">
     <div>
       <h1 style="font-size:40px">Hi, I'm Tyron 👋</h1>
@@ -94,7 +94,7 @@ banner:()=>`<section style="background:linear-gradient(120deg,var(--teal-soft),v
 
 'tile-devhub':()=>tile('window','teal','Dev Hub','Rust · native macOS app','One window for every Claude Code and Codex chat across all repos, and the same chat on the phone. 257 MB instead of ~1 GB.',[['Rust','amber'],['Chromium (CEF)','blue'],['Claude Code','red'],['PWA','violet']]),
 'tile-vnime':()=>tile('key','red','VnIme','Rust · MIT · macOS input method','Telex Vietnamese typing with no underline, English kept intact, and Chrome\'s address bar handled right.',[['Rust','amber'],['Swift','red'],['InputMethodKit','blue'],['0 deps','green']]),
-'tile-tales':()=>tile('rocket','violet','Tales of Ascension','Live on Google Play','Solo-built wuxia auto-battler card RPG: client, backend and combat engine.',[['Next.js','blue'],['Capacitor','teal'],['Go','teal'],['PostgreSQL','violet'],['Cocos Creator','amber']]),
+'wide-tales':()=>tile('rocket','violet','Tales of Ascension','Live on Google Play','Solo-built wuxia auto-battler card RPG: client, backend and combat engine.',[['Next.js','blue'],['Capacitor','teal'],['Go','teal'],['PostgreSQL','violet'],['Cocos Creator','amber']]).replace('height:206px','height:auto'),
 
 // Luật dựng pipeline: code tất định lo điều phối, model lo phán đoán, người duyệt việc không đảo ngược được.
 rule:()=>`<section>

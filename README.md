@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-banner-dark.png"><img src="images/card-banner-light.png" alt="Hi, I'm Tyron. Full-stack engineer from Vietnam who ships things end-to-end and builds them with AI agents. Go, Rust, Next.js, TypeScript, PostgreSQL, Claude Agent SDK. One solo-built game live on Google Play, five AI pipelines, three public dev tools, a 24/7 home lab."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/card-banner2-dark.png"><img src="images/card-banner2-light.png" alt="Hi, I'm Tyron. Full-stack engineer from Vietnam who ships things end-to-end and builds them with AI agents. Go, Rust, Next.js, TypeScript, PostgreSQL, Claude Agent SDK. One solo-built game live on Google Play, five AI pipelines, three public dev tools, a 24/7 home lab."></picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tyron-nhat-anh-a484a4154/"><img src="https://img.shields.io/badge/LinkedIn-tyron--nhat--anh-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -7,13 +7,12 @@
 
 ## 🚀 Things I've shipped
 
+<a href="https://play.google.com/store/apps/details?id=com.mgho.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-wide-tales-dark.png"><img src="images/card-wide-tales-light.png" alt="Tales of Ascension: solo-built wuxia auto-battler card RPG, live on Google Play. Next.js, Capacitor, Go, PostgreSQL, Cocos Creator." width="100%"></picture></a>
+
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/TyronNA/devhub-app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-devhub-dark.png"><img src="images/card-tile-devhub-light.png" alt="Dev Hub: native macOS app in Rust. One window for every Claude Code and Codex chat across all repos, and the same chat on the phone." width="100%"></picture></a></td>
 <td width="50%"><a href="https://github.com/TyronNA/vn-ime"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-vnime-dark.png"><img src="images/card-tile-vnime-light.png" alt="VnIme: Telex Vietnamese input method for macOS in Rust and Swift, MIT licensed, no dependencies." width="100%"></picture></a></td>
-</tr>
-<tr>
-<td colspan="2" align="center"><table><tr><td width="460"><a href="https://play.google.com/store/apps/details?id=com.mgho.app"><picture><source media="(prefers-color-scheme: dark)" srcset="images/card-tile-tales-dark.png"><img src="images/card-tile-tales-light.png" alt="Tales of Ascension: solo-built wuxia auto-battler card RPG, live on Google Play. Next.js, Capacitor, Go, PostgreSQL, Cocos Creator." width="100%"></picture></a></td></tr></table></td>
 </tr>
 </table>
 
